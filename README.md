@@ -19,3 +19,5 @@ Use relative asset URLs for plain HTML. Project sites usually live under /reposi
 Open the first failed build step for the offending project or asset. Check the browser console and Network tab for runtime errors and missing requests. Validation checks local HTML script, image and stylesheet references. CSS URLs, dynamic imports and application behavior still need browser testing.
 
 Only common browser asset extensions listed in .github/pages.py are staged. JSON data, PDFs, source maps, hidden files and development directories are excluded by default. Review and extend the asset list for your own public files. Keep private material outside the selected site. Browser bundles and allowed files are public, including any keys embedded in them. Only run builds for projects and dependencies you trust.
+
+The empty template skips deployment successfully. Add a project to activate publishing. The workflow uses Node 24.
